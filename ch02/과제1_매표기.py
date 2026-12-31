@@ -7,6 +7,8 @@
 
 if not 나이.isdigit():
     print("나이 표기 오류입니다.")
+elif int(나이)>120:
+    print("나이 표기 오류입니다.")
 elif not 시간.isdigit() :
     print("시간 표기 오류입니다.")
 elif 24<=int(시간):
