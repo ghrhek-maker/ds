@@ -48,6 +48,7 @@ else:
 
 
     print()
+    print("-도전과제-")
     print("="*30)
     print("     한빛시네마 입장권")
     print("-"*30)
